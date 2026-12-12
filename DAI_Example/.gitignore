@@ -1,0 +1,28 @@
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# IDE and generated project files
+**/.vs/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Unreal-generated logs and temporary files
+**/Build/**/FileOpenOrder/*.log
+WritePermissions.*.temp
+*.tmp
+*.user
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
